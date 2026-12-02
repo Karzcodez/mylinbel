@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact us</title>
+     <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap%22 rel="stylesheet">
+ 
+    <style>
+                * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        /* Announcement Bar */
+ 
+        .announcement {
+            background: #171717;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 10px;
+            letter-spacing: 3px;
+        }
+        body {
+            background-color: #f8f6f1;
+            color: #171717;
+            font-family: 'Montserrat', sans-serif;
+        }
+          /* Navigation */
+ 
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 7%;
+            border-bottom: 1px solid #dedbd4;
+        }
+ 
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 35px;
+            font-weight: 700;
+            letter-spacing: 4px;
+        }
+ 
+        nav .links {
+            display: flex;
+            gap: 25px;
+        }
+ 
+        nav a {
+            text-decoration: none;
+            color: #222;
+            font-size: 10px;
+            letter-spacing: 1.5px;
+            font-weight: 500;
+        }
+ 
+        nav a:hover {
+            color: #a18a70;
+        }
+          form {
+            border: 2px solid #a5a0a0;
+            width: 450px;
+            padding: 40px;
+            font-size: 18px;
+            margin: 20px auto;
+ 
+        }
+        h1 {
+            text-align: left;
+            padding-left: 40px;
+            
+        }
+        h3 {
+            text-align: center;
+            font-family: 'Cormorant Garamond', serif;
+        }
+        input {
+            width: 100%;
+            padding: 2px;
+            margin-bottom: 10px;
+            box-sizing: border-box;/* Keeps the original width and height, including padding and border */
+        
+        }
+        .btn {
+            text-align: center;
+        }
+        button {
+            color: white;
+            font-family: 'Cormorant Garamond', serif;
+            background-color: #828382; /* Green */
+            border: 2px solid #6f6f6f;
+            padding: 6px 15px;
+            font-size: 16px;           
+        }
+        button:hover {
+            background-color: #cbc5c5; /* Darker green */
+            transform: scale(1.1); /* Slightly enlarge the button */
+            color: #424242;
+        }
+        h2 {
+            font-family: 'Cormorant Garamond', serif;
+            text-align: center;
+        }
+        /* Hero Section Container */
+.hero-section {
+  display: flex;
+  align-items: stretch;
+  background-color: #cbcbcb; /* Light mint/teal green background */
+  width: 100%;
+  min-height: 450px;
+  margin-bottom: 40px; /* Space before your login form */
+  
+}
+ 
+/* Left Content Area */
+.hero-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 60px;
+  text-align: left;
+}
+ 
+/* Small Subtitle */
+.hero-subtitle {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #272828;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+ 
+/* Main Heading */
+.hero-content h1 {
+  font-size: 3.5rem;
+  font-family: serif; /* Match your site's header typography */
+  color: #1c1d1d;
+  line-height: 1.1;
+  font-weight: normal;
+  max-width: 450px;
+  text-align: left;
+}
+ 
+/* Right Image Area */
+.hero-image {
+  flex: 1;
+  overflow: hidden;
+}
+ 
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+ 
+ 
+/* Main 2-Column Split Container */
+.contact-layout {
+  display: flex;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+  align-items: flex-start;
+}
+ 
+/* Left Column Styling */
+.contact-info-column {
+  flex: 1.2;
+}
+.parent-container { /* Replace with your actual parent wrapper class or ID */
+    display: flex;
+    flex-direction: column; /* This forces them to stack vertically top-to-bottom */
+}
+ 
+.section-title {
+  font-size: 2.5rem;
+  font-family: serif;
+  color: #113f30;
+  margin-bottom: 40px;
+  font-weight: normal;
+}
+ 
+/* Inner Grid for the 6 Contact Items */
+.inquiries-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px 30px;
+}
+ 
+.inquiry-item h3 {
+  font-size: 1.1rem;
+  font-family: serif;
+  color: #113f30;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+ 
+.inquiry-item a,
+.inquiry-item p {
+  font-size: 0.85rem;
+  color: #2c5e4b;
+  text-decoration: underline;
+}
+ 
+.inquiry-item a {
+  display: block;
+}
+ 
+.inquiry-item a:hover {
+  color: #113f30;
+}
+/* Footer */
+ 
+        footer {
+            background: #171717;
+            color: white;
+            padding: 55px 7% 25px;
+            text-align: center;
+        }
+ 
+        footer h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 45px;
+            letter-spacing: 5px;
+            font-weight: 500;
+        }
+ 
+        footer p {
+            font-size: 10px;
+            letter-spacing: 2px;
+            color: #c2bdb5;
+            margin-top: 15px;
+        }
+ 
+        .footer-links {
+            margin: 30px 0;
+        }
+ 
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            font-size: 10px;
+            letter-spacing: 2px;
+            margin: 0 12px;
+        }
+ 
+        footer .copyright {
+            border-top: 1px solid #454545;
+            padding-top: 20px;
+            margin-top: 35px;
+            font-size: 9px;
+        }
+        .login-section {
+    width: 100%;
+    clear: both;
+}
+ 
+    </style>
+</head>
+<body>
+      <!-- Announcement -->
+ 
+    <div class="announcement">
+        DISCOVER THE ART OF MODERN FASHION
+    </div>
+    <link rel="stylesheet" href="index.css">
+     <!-- Navigation -->
+ 
+    <nav>
+ 
+        <div class="logo">MYLINBEL</div>
+ 
+        <div class="links">
+            <a href="index.html">HOME</a>
+            <a href="women.html">WOMEN</a>
+            <a href="men.html">MEN</a>
+            <a href="kids.html">KIDS</a>
+            <a href="accessories.html">ACCESSORIES</a>
+            <a href="brands.html">BRANDS</a>
+            <a href="contact.html">CONTACT</a>
+        </div>
+        </nav><br>
+        <section class="hero-section">
+  <!-- Left Side: Text Content -->
+  <div class="hero-content">
+    <span class="hero-subtitle">Contact</span>
+    <h1>Get in touch<br>
+     with us</h1>
+  </div>
+ 
+  <!-- Right Side: Image -->
+  <div class="hero-image">
+    <img src="e4163567d7098a2aea6a2d0cd5de41ce.jpg" alt="collab" />
+ 
+  </div>
+ 
+</section>
+        <section class="contact-layout">
+  <!-- Left Column: Contact Inquiries Grid -->
+  <div class="contact-info-column">
+    <h2 class="section-title">Contact us</h2>
+    
+    <div class="inquiries-grid">
+      <div class="inquiry-item">
+        <h3>Sales inquiries</h3>
+        <a href="mailto:mylinbel@buisness.com">mylinbel@buisness.com</a>
+      </div>
+      <div class="inquiry-item">
+        <h3>Customer support</h3>
+        <a href="mailto:mylinbel@customerservice.com">mylinbel@customerservice.com</a>
+      </div>
+      <div class="inquiry-item">
+        <h3>Partner requests</h3>
+        <a href="mailto:mylinbel@partners.com">mylinbel@partners.com</a>
+      </div>
+      <div class="inquiry-item">
+        <h3>Press and media</h3>
+        <a href="mailto:mylinbel@press.com">mylinbel@press.com</a>
+      </div>
+      <div class="inquiry-item">
+        <h3>General inquiries</h3>
+        <p>Call +1 917 780 4130</p>
+      </div>
+      <div class="inquiry-item">
+        <h3>Career opportunities</h3>
+        <a href="mailto:mylinbel@careers.com">mylinbel@careers.com</a>
+      </div>
+    </div>
+  </div>
+  </section>
+ 
+  <section class="login-section">
+    <form>
+    <h3>Login Form</h3>
+    <label for="username">Username:</label> <br>
+    <input type="text" id="username" name="username" required> <br>
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br>
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" required><br>
+    <div class="btn"><br>
+        <button type="submit">Login</button>
+        <button type="reset">Reset</button>
+    </div>
+ 
+</form>
+  </section>
+  <!-- Footer -->
+ 
+    <footer>
+ 
+        <h2>MYLINBEL</h2>
+ 
+        <p>WHERE FASHION MEETS ART</p>
+ 
+        <div class="footer-links">
+ 
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT</a>
+            <a href="brands.html">BRANDS</a>
+            <a href="newarrivals.html">NEW ARRIVALS</a>
+ 
+        </div>
+ 
+        <p class="copyright">
+            © 2026 MYLINBEL. ALL RIGHTS RESERVED.
+        </p>
+ 
+    </footer>
+ 
+ 
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet Our Team - MYLINBEL</title>
+    <style>
+        body {
+            background-color: #f8f6f1;
+            color: #171717;
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+        }
+ 
+        /* Top-Left Editorial Brand Header */
+        .top-bar {
+            background-color: #fcfbf8;
+            padding: 26px 45px 18px 45px;
+            border-bottom: 1px solid #9c8b77;
+            text-align: left;
+        }
+ 
+        .brand-logo {
+            color: #171717;
+            font-size: 32px;
+            font-weight: bold;
+            letter-spacing: 9px;
+            margin: 0;
+            text-align: left;
+        }
+ 
+        .paris-note {
+            color: #9c8b77;
+            font-size: 11px;
+            letter-spacing: 4px;
+            margin: 5px 0 0 0;
+            text-align: left;
+        }
+ 
+        .page-content {
+            padding: 35px 30px 20px 30px;
+        }
+ 
+        .hairline {
+            width: 120px;
+            border: 1px solid #9c8b77;
+            margin: 14px auto 26px auto;
+        }
+ 
+        h2 {
+            text-align: center;
+            font-size: 30px;
+            letter-spacing: 3px;
+            margin-top: 5px;
+            margin-bottom: 8px;
+        }
+ 
+        .intro-quote {
+            text-align: center;
+            color: #555555;
+            font-size: 17px;
+            margin-top: 0;
+            margin-bottom: 35px;
+        }
+ 
+        h3 {
+            text-align: center;
+            color: #9c8b77;
+            font-size: 14px;
+            letter-spacing: 4px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+ 
+        table {
+            width: 84%;
+            margin: 0 auto 30px auto;
+            border-spacing: 28px;
+        }
+ 
+        td {
+            background-color: #fcfbf8;
+            border-top: 2px solid #9c8b77;
+            border-bottom: 2px solid #9c8b77;
+            border-left: 1px solid #dedbd4;
+            border-right: 1px solid #dedbd4;
+            border-radius: 8px;
+            text-align: center;
+            padding: 24px 18px;
+            vertical-align: top;
+            width: 50%;
+            transition: background-color 0.3s, border-color 0.3s;
+        }
+ 
+        td:hover {
+            background-color: #ffffff;
+            border-color: #171717;
+        }
+ 
+        img {
+            display: block;
+            margin: 0 auto 16px auto;
+            border: 1px solid #9c8b77;
+            border-radius: 6px;
+            width: 320px;
+            height: 220px;
+            object-fit: cover;
+            object-position: center top;
+        }
+ 
+        .member-name {
+            text-align: center;
+            font-size: 20px;
+            letter-spacing: 1px;
+            margin-top: 6px;
+            margin-bottom: 4px;
+        }
+ 
+        .role {
+            text-align: center;
+            color: #9c8b77;
+            font-size: 12px;
+            font-weight: bold;
+            letter-spacing: 2.5px;
+            margin-top: 2px;
+            margin-bottom: 10px;
+        }
+ 
+        .card-rule {
+            width: 45px;
+            border: 1px solid #dedbd4;
+            margin: 10px auto 12px auto;
+        }
+ 
+        .bio {
+            text-align: center;
+            color: #333333;
+            font-size: 15px;
+            line-height: 1.6;
+            margin-top: 6px;
+            margin-bottom: 0;
+        }
+ 
+        /* Bottom Banner Footer */
+        .bottom-banner {
+            background-color: #171717;
+            color: #ffffff;
+            text-align: center;
+            padding: 24px 15px;
+            margin-top: 40px;
+            width: 100%;
+            border-top: 2px solid #9c8b77;
+        }
+ 
+        .bottom-brand {
+            font-size: 18px;
+            font-weight: bold;
+            letter-spacing: 4px;
+            margin: 0 0 5px 0;
+        }
+ 
+        .bottom-tagline {
+            font-size: 11px;
+            letter-spacing: 2.5px;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+ 
+    <div class="top-bar">
+        <p class="brand-logo">MYLINBEL</p>
+        <p class="paris-note">MAISON DE STYLE</p>
+    </div>
+ 
+    <div class="page-content">
+        <h2><i>L'Équipe</i> &bull; Meet Our Team</h2>
+        <hr class="hairline">
+        <p class="intro-quote"><i>Effortless silhouettes, curated details, and the voices shaping MYLINBEL.</i></p>
+ 
+        <h3>ATELIER &amp; CREATIVE DIRECTION</h3>
+        <table>
+            <!-- Row 1 -->
+            <tr>
+                <td>
+                    <img src="divaNAN.png" alt="Nan Lin Latt Eain">
+                    <p class="member-name"><b>Nan Lin Latt Eain</b></p>
+                    <p class="role">LEAD DESIGNER &amp; DEVELOPER</p>
+                    <hr class="card-rule">
+                    <p class="bio">Coded and designed the Men's, Women's, and Team sections, and curated the fashion collections.</p>
+                </td>
+                <td>
+                    <img src="MAYgrande.png" alt="May Myat Khaing Htet">
+                    <p class="member-name"><b>May Myat Khaing Htet</b></p>
+                    <p class="role">WEB DEVELOPER</p>
+                    <hr class="card-rule">
+                    <p class="bio">Built the Home (index), Kids, and Accessories sections of MYLINBEL.</p>
+                </td>
+            </tr>
+ 
+            <!-- Row 2 -->
+            <tr>
+                <td>
+                    <img src="kiMIN.png" alt="Mya Min Yati">
+                    <p class="member-name"><b>Mya Min Yati</b></p>
+                    <p class="role">BRAND &amp; LOGO CREATOR</p>
+                    <hr class="card-rule">
+                    <p class="bio">Created the MYLINBEL logo and worked on the Brands and Contact pages.</p>
+                </td>
+                <td>
+                    <img src="reposlay.png" alt="Saw Thura Htet">
+                    <p class="member-name"><b>Saw Thura Htet</b></p>
+                    <p class="role">IMAGE RESEARCHER &amp; FILE ORGANIZER</p>
+                    <hr class="card-rule">
+                    <p class="bio">Researched images and kept the project files and folders organized.</p>
+                </td>
+            </tr>
+        </table>
+    </div>
+ 
+    <div class="bottom-banner">
+        <p class="bottom-brand">MYLINBEL</p>
+        <p class="bottom-tagline">WHERE FASHION MEETS ART</p>
+    </div>
+ 
+</body>
+</html>
